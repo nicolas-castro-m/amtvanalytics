@@ -1,14 +1,29 @@
 Package: amtvanalytics
-Title: What the Package Does (One Line, Title Case)
-Version: 0.0.0.9000
+Title: Analisis Exploratorio y de Componentes Principales
+Version: 0.1.0
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("Nicolas", role = c("aut", "cre"), email = "first.last@example.com")
+Description: Funciones para el analisis exploratorio de datos (estructura,
+    resumen, valores faltantes, histogramas, graficos de barras y matriz de
+    correlacion con eleccion automatica del metodo) y para el analisis de
+    componentes principales (cargas, contribuciones, cosenos cuadrados,
+    grafico de cargas y grafico de sedimentacion).
 License: MIT + file LICENSE
+URL: https://github.com/nicolas-castro-m/amtvanalytics
+BugReports: https://github.com/nicolas-castro-m/amtvanalytics/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.2
+Depends: 
+    R (>= 4.0.0)
 Imports:
-  ggplot2,
-  dplyr,
-  corrplot
+    corrplot,
+    ggplot2 (>= 3.4.0),
+    grDevices,
+    grid,
+    rlang,
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
